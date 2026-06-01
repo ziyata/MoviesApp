@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Toolbar -->
+    <color name="toolbar_orange">#F57327</color>
+
+    <!-- Brand -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- UI -->
+    <color name="star_color">#FFD700</color>
+    <color name="error_color">#FFB00020</color>
+    <color name="rating_badge_bg">#CC000000</color>
+    <color name="gradient_start">#CC000000</color>
+    <color name="gradient_end">#00000000</color>
+    <color name="shimmer_base">#E0E0E0</color>
+    <color name="shimmer_highlight">#F5F5F5</color>
+
+    <!-- Genre card palette — cycles through these 10 colors -->
+    <color name="genre_0">#C62828</color>
+    <color name="genre_1">#6A1B9A</color>
+    <color name="genre_2">#1565C0</color>
+    <color name="genre_3">#00695C</color>
+    <color name="genre_4">#E65100</color>
+    <color name="genre_5">#283593</color>
+    <color name="genre_6">#558B2F</color>
+    <color name="genre_7">#4527A0</color>
+    <color name="genre_8">#00838F</color>
+    <color name="genre_9">#AD1457</color>
+</resources>
